@@ -27,8 +27,8 @@
     "betterhurtcam-fabric.mixins.json"
   ],
   "depends": {
-    "minecraft": ">=26.3",
-    "fabricloader": ">=0.19",
+    "minecraft": ">=26.4",
+    "fabricloader": ">=0.20",
     "ukulib": "^2.2.0"
   }
 }
